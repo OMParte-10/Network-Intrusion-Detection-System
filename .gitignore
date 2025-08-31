@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+*.pkl
+*.joblib
+*.log
+*.pcapng
+*.pcap
+dist/
+build/
+*.DS_Store

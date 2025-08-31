@@ -1,0 +1,5 @@
+# Simple signature rules for nidspy
+bad_ports: [23, 2323, 4444]     # Telnet, Mirai-like, reverse shells
+malicious_cidrs: ["45.0.0.0/8", "185.0.0.0/8"]
+deny_proto: ["0"]               # Example: deny protocol number '0' (IPv6 Hop-by-Hop as string example)
+max_len: 2000                   # Flag jumbo frames
